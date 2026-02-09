@@ -1,0 +1,40 @@
+.project-card {
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: 160px auto;
+  transition: transform var(--transition);
+}
+.project-card:hover {
+  transform: translateY(-4px);
+}
+.project-thumb {
+  background-size: cover;
+  background-position: center;
+  filter: saturate(110%);
+}
+.project-body {
+  padding: 18px;
+}
+.project-title {
+  margin-bottom: 8px;
+}
+.tech {
+  margin: 12px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  display: inline-block;
+  font-size: 0.875rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(124, 92, 255, 0.12);
+  color: var(--text);
+}
+.project-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}

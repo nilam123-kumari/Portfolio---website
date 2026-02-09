@@ -1,0 +1,51 @@
+.contact-side {
+  padding: 20px;
+}
+.links {
+  list-style: none;
+  padding: 0;
+}
+.links li {
+  margin: 8px 0;
+}
+.links a {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--border);
+}
+.links a:hover {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.contact-form {
+  padding: 20px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+.field label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.field input,
+.field textarea {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-soft);
+  color: var(--text);
+  padding: 10px 12px;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(124, 92, 255, 0.15);
+}
+.status {
+  margin-top: 10px;
+  color: var(--accent);
+}
